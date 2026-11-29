@@ -8,6 +8,7 @@ from typing import Any
 
 import yaml
 from dcs.terrain import (
+    Afghanistan,
     Caucasus,
     Falklands,
     Germany,
@@ -26,6 +27,7 @@ from .landmap import load_landmap
 from .seasonalconditions import Season, SeasonalConditions, WeatherTypeChances
 
 ALL_TERRAINS = [
+    Afghanistan(),
     Caucasus(),
     Falklands(),
     Germany(),
